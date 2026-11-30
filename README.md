@@ -77,7 +77,7 @@ Rewrite or proofread any text in its original language. Choose between **Rewrite
 ### Install
 
 ```bash
-bash <(curl -fsSL https://raw.githubusercontent.com/Mandrhax/Leksis/v1.12.0-beta.1/install.sh)
+bash <(curl -fsSL https://raw.githubusercontent.com/Mandrhax/Leksis/v1.12.0-beta.2/install.sh)
 ```
 
 > ⚠️ Use `bash <(curl ...)` — **not** `curl ... | bash`. The installer is interactive.
@@ -319,6 +319,9 @@ Users switch the UI language instantly with the language selector — the prefer
 ---
 
 ## 🎉 What's new
+
+### v1.12.0-beta.2
+**Security update + hardening.** Upgrades Next.js to 16.4.6, resolving the November 2026 Next.js security advisories (cross-user/cross-tenant `use cache` disclosure, reverse-proxy response injection, and related issues). Also hardens the TypeScript config (`noUnusedLocals`/`noUnusedParameters`) and adds tests for the crypto module (AES-GCM round-trip, IV uniqueness, tamper detection).
 
 ### v1.12.0-beta.1
 **Beta: optional glossary groups.** Several glossaries (typically one per language pair) can now share a group name, e.g. "Watch industry". Users see and toggle one entry per group in Settings instead of every individual glossary; the admin glossary list still manages each one (and its terms) individually, shown under the group. Edit an existing glossary's name, description or group from Admin → Glossary.
