@@ -28,7 +28,6 @@ export const FeedbackSubmitSchema = z.object({
   tab:            z.enum(WORKSPACE_TABS).optional(),
   uiLocale:       z.enum(['en', 'de', 'fr', 'it']).optional(),
 })
-export type FeedbackSubmit = z.infer<typeof FeedbackSubmitSchema>
 
 /** Contexte joint quand l'utilisateur l'accepte. La version et le navigateur sont relevés par le serveur. */
 export interface FeedbackContext {
